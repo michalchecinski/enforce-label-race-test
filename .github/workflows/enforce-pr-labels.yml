@@ -6,6 +6,6 @@ permissions: {}
 jobs:
   enforce-label:
     name: Enforce Label
-    uses: bitwarden/gh-actions/.github/workflows/_enforce-pr-labels-sdlc.yml@main
+    uses: bitwarden/gh-actions/.github/workflows/_enforce-pr-labels-sdlc.yml@RTE-35-fix-enforce-label-race
     permissions:
       pull-requests: read
