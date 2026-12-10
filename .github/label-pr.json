@@ -4,5 +4,7 @@
     "t:bugfix": ["fix"],
     "t:tech-debt": ["chore"]
   },
-  "path_patterns": {}
+  "path_patterns": {
+    "t:docs": ["docs/"]
+  }
 }
