@@ -1,0 +1,8 @@
+{
+  "title_patterns": {
+    "t:feature": ["feat"],
+    "t:bugfix": ["fix"],
+    "t:tech-debt": ["chore"]
+  },
+  "path_patterns": {}
+}
